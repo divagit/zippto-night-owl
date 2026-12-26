@@ -1,0 +1,26 @@
+# Large raw and cleaned data files (keep metadata like questions.md & cost_sheet.json)
+Data/raw/*.csv
+Data/cleaned/*.csv
+data/raw/*.csv
+data/cleaned/*.csv
+*.csv
+!Data/raw/cost_rider_by_hour.csv
+
+# Python virtual environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
